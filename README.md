@@ -1,2 +1,2 @@
 # Archivos-proyecto-Javier
-Los archivos  configuración, scripts y documentos utilizados para el proyecto
+Los archivos de configuración, scripts y documentos utilizados para el proyecto
